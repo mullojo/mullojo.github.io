@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mullojo.github.io/orange-purse/sitemap.xml
